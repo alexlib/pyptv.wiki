@@ -1,3 +1,3 @@
 Welcome to the PyPTV wiki!
 
-* Complete VirtualBox package for zero installation of PyPTV
+* [How to get started using VirtualBox image](https://github.com/alexlib/pyptv/wiki/Using-our-Virtual-Machine)
